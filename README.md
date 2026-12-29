@@ -2,6 +2,8 @@
 
 LearnFlow is a production-grade Flutter mobile application designed for students studying in low-connectivity or unstable internet environments. It uses a **feature-first clean architecture**, **Riverpod 3**, **GoRouter**, **Dio** with single-flight token refresh, **SQLite (sqflite)** local persistence, an **outbox-based offline sync engine**, and **real-time WebSocket** integration.
 
+**Repository:** [https://github.com/atikur01/lms_app](https://github.com/atikur01/lms_app)
+
 ## Screenshots
 
 | Home Dashboard | Explore Courses | My Learning | Profile & Settings |
@@ -74,7 +76,7 @@ lib/
 
 1. Clone the repository and open the project root:
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/atikur01/lms_app.git
    cd lms_app
    ```
 2. Install packages:
